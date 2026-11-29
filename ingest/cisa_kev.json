@@ -1,6 +1,6 @@
 {
-  "catalogVersion": "2026.10.08",
-  "count": 1739,
+  "catalogVersion": "2026.11.27",
+  "count": 1808,
   "vulnerabilities": {
     "CVE-2002-0367": {
       "dateAdded": "2022-03-03",
@@ -4362,6 +4362,14 @@
       "dateAdded": "2023-05-12",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2023-25914": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2023-25915": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2023-26083": {
       "dateAdded": "2023-04-07",
       "knownRansomwareCampaignUse": "Unknown"
@@ -4886,6 +4894,10 @@
       "dateAdded": "2025-06-25",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2024-10441": {
+      "dateAdded": "2026-11-18",
+      "knownRansomwareCampaignUse": "Known"
+    },
     "CVE-2024-1086": {
       "dateAdded": "2024-05-30",
       "knownRansomwareCampaignUse": "Known"
@@ -5056,6 +5068,10 @@
     },
     "CVE-2024-27443": {
       "dateAdded": "2025-05-19",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2024-27834": {
+      "dateAdded": "2026-11-04",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2024-28986": {
@@ -5966,8 +5982,16 @@
       "dateAdded": "2025-10-30",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2025-41450": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2025-42599": {
       "dateAdded": "2025-04-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2025-42884": {
+      "dateAdded": "2026-11-20",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2025-42999": {
@@ -6166,6 +6190,10 @@
       "dateAdded": "2026-04-13",
       "knownRansomwareCampaignUse": "Known"
     },
+    "CVE-2025-61624": {
+      "dateAdded": "2026-10-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2025-61757": {
       "dateAdded": "2025-11-21",
       "knownRansomwareCampaignUse": "Unknown"
@@ -6290,6 +6318,10 @@
       "dateAdded": "2026-05-06",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-0322": {
+      "dateAdded": "2026-10-14",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-0770": {
       "dateAdded": "2026-07-21",
       "knownRansomwareCampaignUse": "Unknown"
@@ -6302,16 +6334,132 @@
       "dateAdded": "2026-10-02",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-102764": {
+      "dateAdded": "2026-10-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-102895": {
+      "dateAdded": "2026-11-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-103406": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-104286": {
       "dateAdded": "2026-10-01",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-104935": {
+      "dateAdded": "2026-10-13",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-105133": {
+      "dateAdded": "2026-10-14",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-105134": {
+      "dateAdded": "2026-10-14",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-10520": {
       "dateAdded": "2026-06-11",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-106931": {
+      "dateAdded": "2026-10-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-109618": {
+      "dateAdded": "2026-10-26",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-109619": {
+      "dateAdded": "2026-10-26",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-110447": {
+      "dateAdded": "2026-10-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-110936": {
+      "dateAdded": "2026-10-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-111357": {
+      "dateAdded": "2026-10-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-111497": {
+      "dateAdded": "2026-10-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-111560": {
+      "dateAdded": "2026-11-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-111793": {
+      "dateAdded": "2026-11-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-114625": {
+      "dateAdded": "2026-10-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-114713": {
+      "dateAdded": "2026-11-13",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-115731": {
+      "dateAdded": "2026-11-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-11645": {
       "dateAdded": "2026-06-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-116606": {
+      "dateAdded": "2026-11-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-116779": {
+      "dateAdded": "2026-11-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-118527": {
+      "dateAdded": "2026-10-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-119977": {
+      "dateAdded": "2026-11-03",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-120705": {
+      "dateAdded": "2026-11-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-123039": {
+      "dateAdded": "2026-11-13",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-123158": {
+      "dateAdded": "2026-11-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-123218": {
+      "dateAdded": "2026-11-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-123890": {
+      "dateAdded": "2026-11-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-124194": {
+      "dateAdded": "2026-11-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-125350": {
+      "dateAdded": "2026-11-10",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-12569": {
@@ -6322,8 +6470,64 @@
       "dateAdded": "2026-01-29",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-129243": {
+      "dateAdded": "2026-11-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-129448": {
+      "dateAdded": "2026-11-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-131914": {
+      "dateAdded": "2026-11-24",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-132165": {
+      "dateAdded": "2026-11-24",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-132224": {
+      "dateAdded": "2026-11-24",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-133275": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-133303": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-133311": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-133323": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-133324": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-133469": {
+      "dateAdded": "2026-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-133968": {
+      "dateAdded": "2026-11-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-1340": {
       "dateAdded": "2026-04-08",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-134624": {
+      "dateAdded": "2026-11-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-136716": {
+      "dateAdded": "2026-11-27",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-15409": {
@@ -6360,6 +6564,10 @@
     },
     "CVE-2026-19490": {
       "dateAdded": "2026-09-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-19868": {
+      "dateAdded": "2026-11-06",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-20045": {
@@ -6414,6 +6622,10 @@
       "dateAdded": "2026-07-29",
       "knownRansomwareCampaignUse": "Known"
     },
+    "CVE-2026-20320": {
+      "dateAdded": "2026-11-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-20349": {
       "dateAdded": "2026-08-11",
       "knownRansomwareCampaignUse": "Unknown"
@@ -6460,6 +6672,10 @@
     },
     "CVE-2026-21533": {
       "dateAdded": "2026-02-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-21589": {
+      "dateAdded": "2026-10-15",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-21643": {
@@ -6598,8 +6814,16 @@
       "dateAdded": "2026-04-23",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-40217": {
+      "dateAdded": "2026-11-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-41091": {
       "dateAdded": "2026-05-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-41709": {
+      "dateAdded": "2026-10-28",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-41940": {
@@ -6642,6 +6866,10 @@
       "dateAdded": "2026-07-01",
       "knownRansomwareCampaignUse": "Known"
     },
+    "CVE-2026-46300": {
+      "dateAdded": "2026-10-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-46817": {
       "dateAdded": "2026-07-15",
       "knownRansomwareCampaignUse": "Unknown"
@@ -6656,6 +6884,10 @@
     },
     "CVE-2026-48282": {
       "dateAdded": "2026-07-07",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-48356": {
+      "dateAdded": "2026-10-27",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-48558": {
@@ -6830,6 +7062,10 @@
       "dateAdded": "2026-09-08",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-76418": {
+      "dateAdded": "2026-10-29",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-76460": {
       "dateAdded": "2026-09-16",
       "knownRansomwareCampaignUse": "Unknown"
@@ -6838,8 +7074,16 @@
       "dateAdded": "2026-09-14",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-76466": {
+      "dateAdded": "2026-11-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-76504": {
       "dateAdded": "2026-09-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-76519": {
+      "dateAdded": "2026-10-14",
       "knownRansomwareCampaignUse": "Unknown"
     },
     "CVE-2026-8037": {
@@ -6934,6 +7178,14 @@
       "dateAdded": "2026-10-04",
       "knownRansomwareCampaignUse": "Unknown"
     },
+    "CVE-2026-90436": {
+      "dateAdded": "2026-11-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-90817": {
+      "dateAdded": "2026-11-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     "CVE-2026-9082": {
       "dateAdded": "2026-05-22",
       "knownRansomwareCampaignUse": "Unknown"
@@ -6956,6 +7208,30 @@
     },
     "CVE-2026-9586": {
       "dateAdded": "2026-09-02",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-96652": {
+      "dateAdded": "2026-10-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-96654": {
+      "dateAdded": "2026-10-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-96655": {
+      "dateAdded": "2026-10-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-96656": {
+      "dateAdded": "2026-10-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-96951": {
+      "dateAdded": "2026-10-13",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    "CVE-2026-97229": {
+      "dateAdded": "2026-10-29",
       "knownRansomwareCampaignUse": "Unknown"
     }
   }
